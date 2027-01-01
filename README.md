@@ -19,6 +19,7 @@ My journey of solving LeetCode problems, mastering DSA, and improving problem-so
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Mallinath-Doddamani/LeetCode---Journey/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/Mallinath-Doddamani/LeetCode---Journey/tree/master/0009-palindrome-number) |
 ## Recursion
 |  |
 | ------- |
